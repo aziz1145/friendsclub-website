@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000; /* black theme */
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.container img {
+  width: 200px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #9be000; /* green from logo */
+  font-size: 48px;
+  margin: 10px 0;
+}
+
+p {
+  color: #fff;
+  font-size: 18px;
+}
